@@ -1,0 +1,1 @@
+python simple_agent.py --local --intelligent --watch    
